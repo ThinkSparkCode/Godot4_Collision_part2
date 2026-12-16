@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cbn2m3u3n2xk6"]
+
+[ext_resource type="Texture2D" uid="uid://b70woip65n1pg" path="res://Assets/grass_platform.png" id="1_kl2qe"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oavlx"]
+size = Vector2(256, 63)
+
+[node name="grass" type="StaticBody2D" unique_id=661166838]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1148882642]
+texture = ExtResource("1_kl2qe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=70931248]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_oavlx")

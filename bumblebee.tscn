@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bl4do5cjegca1"]
+
+[ext_resource type="Script" uid="uid://di8e8thkfjtyh" path="res://bumblebee.gd" id="1_l5uii"]
+[ext_resource type="Texture2D" uid="uid://dnchawgdo6cxr" path="res://Assets/bumble_bee.png" id="2_rnphw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_brfkd"]
+radius = 11.0
+
+[node name="bumblebee" type="CharacterBody2D" unique_id=1071580523]
+script = ExtResource("1_l5uii")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1030362301]
+texture = ExtResource("2_rnphw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2089352890]
+shape = SubResource("CircleShape2D_brfkd")

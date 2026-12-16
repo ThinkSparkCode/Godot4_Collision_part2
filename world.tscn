@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://vh15b1m4gwsl"]
+
+[ext_resource type="PackedScene" uid="uid://c88so4if6u0b7" path="res://tree.tscn" id="1_aqk2v"]
+[ext_resource type="PackedScene" uid="uid://cbn2m3u3n2xk6" path="res://grass.tscn" id="2_036b0"]
+[ext_resource type="PackedScene" uid="uid://ds85k5fd84ha0" path="res://wall.tscn" id="3_dwbse"]
+[ext_resource type="PackedScene" uid="uid://dxo2epu030li6" path="res://player.tscn" id="4_pkg7o"]
+[ext_resource type="PackedScene" uid="uid://bl4do5cjegca1" path="res://bumblebee.tscn" id="5_036b0"]
+
+[node name="World" type="Node2D" unique_id=1511136147]
+
+[node name="player" parent="." unique_id=81631298 instance=ExtResource("4_pkg7o")]
+position = Vector2(240, 197)
+collision_mask = 7
+
+[node name="Ground" type="Node" parent="." unique_id=1200431914]
+
+[node name="grass" parent="Ground" unique_id=661166838 instance=ExtResource("2_036b0")]
+position = Vector2(59, 260)
+
+[node name="grass2" parent="Ground" unique_id=594143967 instance=ExtResource("2_036b0")]
+position = Vector2(315, 260)
+
+[node name="Walls" type="Node" parent="." unique_id=1298974957]
+
+[node name="wall" parent="Walls" unique_id=419153465 instance=ExtResource("3_dwbse")]
+position = Vector2(77, 212)
+
+[node name="wall2" parent="Walls" unique_id=53941613 instance=ExtResource("3_dwbse")]
+position = Vector2(77, 180)
+
+[node name="wall3" parent="Walls" unique_id=615361590 instance=ExtResource("3_dwbse")]
+position = Vector2(77, 148)
+
+[node name="tree" parent="." unique_id=1585146020 instance=ExtResource("1_aqk2v")]
+position = Vector2(366, 166)
+collision_layer = 2
+
+[node name="grass" parent="." unique_id=1228652246 instance=ExtResource("2_036b0")]
+position = Vector2(571, 260)
+
+[node name="wall" parent="." unique_id=841951241 instance=ExtResource("3_dwbse")]
+position = Vector2(617, 213)
+
+[node name="wall2" parent="." unique_id=369632022 instance=ExtResource("3_dwbse")]
+position = Vector2(617, 181)
+
+[node name="wall3" parent="." unique_id=485286692 instance=ExtResource("3_dwbse")]
+position = Vector2(617, 149)
+
+[node name="bumblebee" parent="." unique_id=1071580523 instance=ExtResource("5_036b0")]
+position = Vector2(513, 166)
+collision_layer = 4
